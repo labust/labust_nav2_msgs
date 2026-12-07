@@ -1,0 +1,15 @@
+std_msgs/Header header
+bool active
+bool hold_position
+bool hold_depth
+bool hold_altitude
+bool hold_yaw
+bool hold_pitch
+bool hold_roll
+float64 north_sp
+float64 east_sp
+float64 depth_sp
+float64 altitude_sp
+float64 roll_sp
+float64 pitch_sp
+float64 yaw_sp

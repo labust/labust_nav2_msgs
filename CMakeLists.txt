@@ -19,6 +19,7 @@ add_compile_options(-Wno-error=deprecated)
 rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/TargetDetectionInfo.msg"
   "msg/EstimatedTargetPosition.msg"
+  "msg/AxisHoldStatus.msg"
   "srv/EnableCameraTracking.srv"
   "srv/AdvanceMissionPhase.srv"
   "srv/SetStationKeepTarget.srv"
